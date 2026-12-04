@@ -17,7 +17,8 @@ bool SongItem::init(const SongData& songData, bool even) {
     auto scene = CCDirector::get()->getRunningScene();
     auto songLayer = scene->getChildByType<CustomSongLayer>(0);
 
-    auto songWidget = CustomSongWidget::create(songData.songInfoObject, songLayer ? songLayer->m_songDelegate : nullptr, songLayer, true, false, false, false, false, 0);
+    // this is possibly wrong
+    auto songWidget = CustomSongWidget::create(songData.songInfoObject, songLayer ? songLayer->m_songDelegate : nullptr, songLayer, true, false, false, false, false, 0, false, false);
     songWidget->setID("song-widget");
     songWidget->setPosition(getContentSize() / 2.f);
     songWidget->setZOrder(1);

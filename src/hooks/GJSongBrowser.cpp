@@ -90,12 +90,11 @@ void MyGJSongBrowser::customSetup() {
         float scale = 0.7f;
 
         fields->m_searchInput = geode::TextInput::create((searchBar->getContentWidth() - 50.f) / scale, "Search", "bigFont.fnt");
-        fields->m_searchInput->setTextAlign(TextInputAlign::Left);
+        fields->m_searchInput->setAlignment(geode::Label::Alignment::Left);
         fields->m_searchInput->setScale(scale);
         fields->m_searchInput->setID("search-input"_spr);
-        fields->m_searchInput->setPosition(searchBar->getContentSize()/2);
+        fields->m_searchInput->setPosition(searchBar->getContentSize() / 2.f);
         fields->m_searchInput->setPositionX(fields->m_searchInput->getPositionX() - 18.f);
-        fields->m_searchInput->getChildByType<CCTextInputNode>(0)->setUserObject("fix"_spr, CCNode::create());
         fields->m_searchInput->setCallback([this] (std::string str) {
             handleSearch(str);
         });

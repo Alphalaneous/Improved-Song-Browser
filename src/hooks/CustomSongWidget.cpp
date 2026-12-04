@@ -3,7 +3,7 @@
 
 class LevelSearchViewLayer : public CCLayer {};
 
-bool MyCustomSongWidget::init(SongInfoObject* songInfo, CustomSongDelegate* songDelegate, bool showSongSelect, bool showPlayMusic, bool showDownload, bool isRobtopSong, bool unkBool, bool isMusicLibrary, int unk) {
+bool MyCustomSongWidget::init(SongInfoObject* songInfo, CustomSongDelegate* songDelegate, bool showSongSelect, bool showPlayMusic, bool showDownload, bool isRobtopSong, bool unkBool, bool isMusicLibrary, int unk1, bool unk2, bool unk3) {
     auto fields = m_fields.self();
     
     auto scene = CCDirector::get()->getRunningScene();
@@ -20,7 +20,7 @@ bool MyCustomSongWidget::init(SongInfoObject* songInfo, CustomSongDelegate* song
         }
     }
     
-    if (!CustomSongWidget::init(songInfo, songDelegate, showSongSelect, showPlayMusic, showDownload, isRobtopSong, unkBool, isMusicLibrary, unk)) return false;
+    if (!CustomSongWidget::init(songInfo, songDelegate, showSongSelect, showPlayMusic, showDownload, isRobtopSong, unkBool, isMusicLibrary, unk1, unk2, unk3)) return false;
     
     if (showSongSelect) {
         fields->m_deleteButonPos = CCPoint{m_deleteBtn->getPositionX() - 36.f, m_deleteBtn->getPositionY() - 5.f};

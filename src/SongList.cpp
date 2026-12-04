@@ -9,7 +9,7 @@ bool SongList::init(const std::vector<SongData>& songData){
     m_list = ScrollLayer::create(getContentSize());
     m_list->m_contentLayer->setLayout(ScrollLayer::createDefaultListLayout());
 
-    addChildAtPosition(m_list, Anchor::Center, -m_list->getScaledContentSize() / 2.f);
+    addChildAtPosition(m_list, Anchor::Center);
 
     bool even = false;
     for (const SongData& data : songData) {

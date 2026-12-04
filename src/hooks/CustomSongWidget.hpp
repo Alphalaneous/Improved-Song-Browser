@@ -11,7 +11,7 @@ class $modify(MyCustomSongWidget, CustomSongWidget) {
 		CCPoint m_deleteButonPos;
 	};
 
-    bool init(SongInfoObject* songInfo, CustomSongDelegate* songDelegate, bool showSongSelect, bool showPlayMusic, bool showDownload, bool isRobtopSong, bool unkBool, bool isMusicLibrary, int unk);
+    bool init(SongInfoObject* songInfo, CustomSongDelegate* songDelegate, bool showSongSelect, bool showPlayMusic, bool showDownload, bool isRobtopSong, bool unkBool, bool isMusicLibrary, int, bool, bool);
     void onPlayback(CCObject* sender);
     void onSelect(CCObject* sender);
     void songStateChanged();
